@@ -324,6 +324,9 @@ AC_DEFUN([OPENJ9_PLATFORM_EXTRACT_VARS_FROM_CPU],
     aarch64)
       OPENJ9_CPU=aarch64
       ;;
+    powerpc)
+      OPENJ9_CPU=ppc-64
+      ;;
     *)
       AC_MSG_ERROR([unsupported OpenJ9 cpu $1])
       ;;

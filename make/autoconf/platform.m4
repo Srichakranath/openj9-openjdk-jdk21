@@ -226,6 +226,11 @@ AC_DEFUN([PLATFORM_EXTRACT_VARS_FROM_OS],
       VAR_OS=aix
       VAR_OS_TYPE=unix
       ;;
+    *os400*)
+      VAR_OS=aix
+      VAR_OS_TYPE=unix
+      host_cpu=powerpc64
+      ;;
     *)
       AC_MSG_ERROR([unsupported operating system $1])
       ;;
