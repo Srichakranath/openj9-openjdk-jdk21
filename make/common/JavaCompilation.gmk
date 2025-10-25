@@ -32,8 +32,8 @@ endif
 
 # Java compilation needs SetupJarArchive and/or SetupZipArchive, if we're
 # generating a jar file or a source zip.
-include JarArchive.gmk
-include ZipArchive.gmk
+include common/JarArchive.gmk
+include common/ZipArchive.gmk
 
 ###
 ### Definitions for common release targets

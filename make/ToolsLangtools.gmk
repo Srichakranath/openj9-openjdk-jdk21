@@ -27,8 +27,8 @@
 default: all
 
 include $(SPEC)
-include MakeBase.gmk
-include JavaCompilation.gmk
+include common/MakeBase.gmk
+include common/JavaCompilation.gmk
 
 ################################################################################
 # Setup the compilation of the properties compilation tool. You can depend

@@ -46,6 +46,12 @@ else ifeq ($(TOOLCHAIN_TYPE), xlc)
   LAUNCHER_CFLAGS += -qvisibility=hidden
 endif
 
+ifeq ($(OPENJDK_BUILD_OS), aix)
+  # IBM i doesn't have an equivalent to sed_config
+  # so anything that needs JIT, must use -brwexec_must
+  LDFLAGS_JDKEXE += -brwexec_must
+endif
+
 LAUNCHER_SRC := $(TOPDIR)/src/java.base/share/native/launcher
 LAUNCHER_CFLAGS += -I$(TOPDIR)/src/java.base/share/native/launcher \
     -I$(TOPDIR)/src/java.base/share/native/libjli \
