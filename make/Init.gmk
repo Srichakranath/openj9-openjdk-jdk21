@@ -332,7 +332,7 @@ else # HAS_SPEC=true
             # or if specified via a make argument directly. In those cases
             # treat it as NOT using jobs at all.
 	    ( cd $(TOPDIR) && \
-	        $(NICE) $(MAKE) $(MAKE_ARGS) $(OUTPUT_SYNC_FLAG) \
+	        $(MAKE) $(MAKE_ARGS) $(OUTPUT_SYNC_FLAG) \
                     $(if $(JOBS), -j $(JOBS)) \
 	            -f make/Main.gmk $(USER_MAKE_VARS) \
 	            $(PARALLEL_TARGETS) $(COMPARE_BUILD_MAKE) $(BUILD_LOG_PIPE) || \
